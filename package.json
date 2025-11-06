@@ -1,0 +1,55 @@
+{
+  "name": "pawshome-client",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PawsHome - Pet Adoption Platform Client",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "preview": "vite preview",
+    "start": "vite"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@stripe/react-stripe-js": "^5.3.0",
+    "@stripe/stripe-js": "^8.3.0",
+
+    "@tanstack/react-query": "^5.90.6",
+    "@tanstack/react-table": "^8.21.3",
+    "axios": "^1.13.2",
+    "clsx": "^2.1.1",
+    "firebase": "^12.5.0",
+    "lucide-react": "^0.552.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.66.0",
+    "react-hot-toast": "^2.6.0",
+    "react-intersection-observer": "^10.0.0",
+    "react-loading-skeleton": "^3.5.0",
+    "react-quill": "^2.0.0",
+    "react-router-dom": "^7.9.5",
+    "react-select": "^5.10.2",
+
+    "tailwind-merge": "^2.5.2",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.0.4",
+
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.22",
+    "globals": "^16.4.0",
+
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "vite": "^7.1.7"
+  }
+}
